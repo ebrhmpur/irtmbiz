@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: "",
       },
     ],
-    sitemap: `${process.env.BASE_URL}/sitemap.xml`,
+    sitemap: `${process.env.BASE_URL || "http://localhost:3000"}/sitemap.xml`,
   };
 }
